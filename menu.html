@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #sub_menu ul li {
+        list-style-type: none;
+        display: block;
+        padding: 10px;
+        background-color: rgb(196, 207, 207);
+        text-align: center;
+        width: 200px;
+        height: auto;
+        border: 1px #ece3e3 solid;
+      }
+      #sub_menu ul li a {
+        text-decoration: none;
+        color: red;
+      }
+      #sub_menu ul li:hover,
+      #sub_menu ul li a:hover {
+        background-color: aqua;
+        cursor: pointer;
+        color: black;
+        /* border-radius: 50px; */
+        border-top-right-radius: 50px;
+        border-bottom-left-radius: 50px;
+      }
+      #sub_menu ul ul {
+        display: none;
+        position: absolute;
+        left: 230px;
+        top: 55px;
+      }
+      #sub_menu ul li:hover ul {
+        display: block;
+      }
+      .sub1 {
+        margin-top: 40px;
+      }
+
+      #menu nav ul {
+        list-style-type: none;
+        background-color: rgb(156, 249, 249);
+        display: flex;
+        padding: 0px;
+      }
+      #menu nav li a {
+        text-decoration: none;
+        padding: 15px 30px;
+        color: rgb(255, 145, 0);
+        display: block;
+      }
+      #menu nav li a:hover {
+        background-color: bisque;
+        color: green;
+      }
+      #menu nav ul ul {
+        display: none;
+        position: absolute;
+        width: 180px;
+        text-align: center;
+      }
+      #menu nav li:hover ul {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="sub_menu">
+      <nav>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li>
+            <a href="">Product</a>
+            <ul>
+              <li><a href="">Dell</a></li>
+              <li><a href="">Acer</a></li>
+              <li><a href="">Asus</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="">Service</a>
+            <ul class="sub1">
+              <li><a href="">Computer Repair</a></li>
+              <li><a href="">Web Development</a></li>
+            </ul>
+          </li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">About Us</a></li>
+          <li><a href="">Site Map</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div id="menu">
+      <nav>
+        <ul>
+          <li><a href="">Home</a></li>
+          <li>
+            <a href="">Product</a>
+            <ul>
+              <li><a href="">Dell</a></li>
+              <li><a href="">Acer</a></li>
+              <li><a href="">Asus</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="">Service</a>
+            <ul>
+              <li><a href="">Computer Repair</a></li>
+              <li><a href="">Web Development</a></li>
+            </ul>
+          </li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">About Us</a></li>
+          <li>
+            <a href="">Site Map</a>
+            <ul>
+              <li><a href="">Facebook</a></li>
+              <li><a href="">Linkin</a></li>
+              <li><a href="">YouTube</a></li>
+              <li><a href="">Google Map</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box1 {
+        width: 200px;
+        height: 200px;
+        background-color: aqua;
+        padding: 10px;
+        text-align: center;
+        position: static;
+        margin: 10px;
+      }
+      .box2 {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(122, 152, 152);
+        padding: 10px;
+        text-align: center;
+        position: static;
+      }
+      .box3 {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(255, 208, 0);
+        padding: 10px;
+        text-align: center;
+        position: fixed;
+        top: 50px;
+        right: 120px;
+      }
+      .row1 {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(122, 152, 152);
+        padding: 10px;
+        text-align: center;
+        position: static;
+      }
+      .row2 {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(17, 202, 97);
+        padding: 10px;
+        text-align: center;
+        position: relative;
+        top: 20px;
+        left: 50px;
+      }
+      .row3 {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(98, 4, 220);
+        padding: 10px;
+        text-align: center;
+        position: static;
+      }
+      .sticky {
+        position: sticky;
+        top: 0;
+        padding: 5px;
+        background-color: #cae8ca;
+        border: 2px solid #4caf50;
+      }
+      #news {
+        width: 100%;
+        height: 20px;
+        background-color: aqua;
+        font-size: 18px;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="">
+      <fieldset>
+        <legend>Login</legend>
+        Username: <input type="text" name="" id="" /> <br />
+        Password: <input type="password" name="" id="" /> <br />
+        <input type="submit" value="Login" />
+      </fieldset>
+    </form>
+    <div id="news">
+      <marquee
+        behavior=""
+        direction="left"
+        onmouseover="this.stop()"
+        onmouseout="this.start()"
+      >
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum sed,
+        nostrum id corrupti aspernatur, architecto rem cum aliquid natus, omnis
+        cumque dolorem dolor quasi consequuntur quisquam ullam praesentium
+        facere debitis. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Quod nam accusantium magnam officia esse omnis odit, animi commodi sed
+        dicta enim velit perferendis numquam pariatur minima quia libero fugit
+        dolor.
+      </marquee>
+    </div>
+
+    <div class="row1">Row One</div>
+    <div class="row2">Row Two</div>
+    <div class="sticky">I have position sticky!</div>
+    <div class="row3">Row Three</div>
+    <div class="box1">Box One</div>
+    <div class="box1">Box One</div>
+    <div class="box1">Box One</div>
+    <div class="box1">Box One</div>
+    <div class="box1">Box One</div>
+    <div class="box3">
+      Box Three
+      <img src="photo/animate.jpg" width="100" />
+    </div>
+    <div class="box2">Box Two</div>
+    <div class="box2">Box Two</div>
+    <div class="box2">Box Two</div>
+    <div class="box2">Box Two</div>
+    <br />
+  </body>
+</html>
